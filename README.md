@@ -1,6 +1,8 @@
 How to run :
-git clone https://github.com/your-username/laravel-todolist.git
-cd laravel-todolist
+git clone https://github.com/Solimansorks/Simple-To-do-list.git
+cd Simple-To-do-list
+unzip todolist.zip
+cd todolist
 composer install
 cp .env.example .env
 php artisan key:generate
